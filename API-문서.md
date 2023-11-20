@@ -37,6 +37,6 @@
 |||포스트를 삭제|
 |공익 단체||공익 단체 조회|
 
-#참고
+# 참고
 * [카카오엔터프라이즈 기술블로그 Tech&(테크앤):티스토리](https://tech.kakaoenterprise.com/127)
 * [kakao i 기술문서](https://docs.kakaoi.ai/)
