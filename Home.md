@@ -38,7 +38,7 @@
 ||[게시글 상세](https://github.com/LawFA/LFA_Server/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-1%EA%B0%9C-%EC%83%81%EC%84%B8)|개별 게시글 상세 내용을 조회|o|
 ||[게시글 등록](https://github.com/LawFA/LFA_Server/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%93%B1%EB%A1%9D)|게시글을 생성|o|
 ||[게시글 수정](https://github.com/LawFA/LFA_Server/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%88%98%EC%A0%95)|게시글을 업데이트|o|
-||[게시글 삭제]()|게시글을 삭제|o|
+||[게시글 삭제](https://github.com/LawFA/LFA_Server/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C)|게시글을 삭제|o|
 |단체 추천|[카테고리 목록]()|카테고리 목록 나열||
 ||[카테고리별 단체 목록]()|카테고리별 단체 목록 조회||
 ||[단체 상세]()|단체 정보 조회||
